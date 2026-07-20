@@ -27,12 +27,9 @@ ai-policy-pipeline/
 ## Install
 
 ```bash
-git clone <your-repo-url>
 cd ai-policy-pipeline
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-pip install -e .          # optional: gives you the `ai-policy-pipeline` CLI command
-```
 
 ## Run
 
@@ -46,13 +43,9 @@ python -m ai_policy_pipeline.pipeline wordclouds
 # Both of the above in one go
 python -m ai_policy_pipeline.pipeline all
 
-# Also live-scrape the SOURCES list in config.py first (needs real internet
+# Also live scrape the SOURCES list in config.py first (needs real internet
 # access to the target sites — company/government pages, not just PyPI)
-python -m ai_policy_pipeline.pipeline all --scrape
-
-# Or, after `pip install -e .`:
-ai-policy-pipeline all --scrape
-```
+python -m ai_policy_pipeline.pipeline all --scrapexs
 
 Everything lands in `outputs/`:
 - `outputs/charts/*.png` — heatmap, prevalence bar, sector comparison, radar
