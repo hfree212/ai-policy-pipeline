@@ -1,8 +1,10 @@
 # AI Policy Pipeline
 
 Scrapes, codes, and visualises how companies, governments, and NGOs frame
-AI/data-science governance themes (transparency, fairness, accountability,
-privacy, safety, robustness...) in their published policies.
+AI governance themes in their published policies. The current analysis tracks
+10 themes: transparency, accountability, fairness, privacy, safety,
+robustness, human oversight, risk management, sustainability, and
+inclusiveness/equity.
 
 ```
 ai-policy-pipeline/
@@ -17,7 +19,11 @@ ai-policy-pipeline/
 │   └── policy_themes.csv  # curated seed dataset (18 orgs, hand-coded from source docs)
 ├── notebooks/
 │   └── ai_policy_analysis.ipynb   # interactive walkthrough, same pipeline
-├── outputs/                # generated charts/CSVs land here (gitignored)
+├── outputs/
+│   ├── charts/             # generated charts (heatmap, prevalence, sector, radar)
+│   ├── charts/wordclouds/  # per-theme word clouds
+│   ├── comparison_table.md
+│   └── ai_policy_findings.md  # short narrative findings note
 ├── tests/
 │   └── test_pipeline.py
 ├── requirements.txt
@@ -30,6 +36,7 @@ ai-policy-pipeline/
 cd ai-policy-pipeline
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+```
 
 ## Run
 
@@ -51,13 +58,15 @@ Everything lands in `outputs/`:
 - `outputs/charts/*.png` — heatmap, prevalence bar, sector comparison, radar
 - `outputs/charts/wordclouds/*.png` — one word cloud per theme
 - `outputs/comparison_table.md` — org-by-org "how they frame it" table
+- `outputs/ai_policy_findings.md` — short narrative findings note
 - `outputs/raw_scrape.csv` — only if you ran with `--scrape`
 
 ## Jupyter
 
 `notebooks/ai_policy_analysis.ipynb` runs the same pipeline interactively,
-cell by cell, with the charts rendered inline — useful for exploring the
-data or presenting findings without touching the CLI.
+cell by cell, with charts rendered inline. It is the easiest way to explore the
+curated dataset, inspect the full theme matrix, and present the generated
+visuals
 
 ## Extending it
 
