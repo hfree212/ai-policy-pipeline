@@ -61,11 +61,22 @@ THEMES = {
     "Inclusiveness / Equity":     [r"inclusiv", r"accessib", r"underrepresented", r"marginali"],
 }
 
-# Themes used for the curated presence matrix + word clouds (subset of THEMES
-# that we have qualitative corpus data for — see theme_corpus.py)
-CORE_THEMES = [
-    "fairness", "robustness", "transparency", "accountability", "privacy", "safety",
-]
+# Themes used for the curated presence matrix + word clouds. These columns match
+# the theme data in data/policy_themes.csv and are kept in the same order as
+# the theme definitions in THEMES so the charts render the full set.
+THEME_COLUMN_MAP = {
+    "Transparency": "transparency",
+    "Accountability": "accountability",
+    "Fairness / Bias": "fairness",
+    "Safety": "safety",
+    "Robustness / Reliability": "robustness",
+    "Privacy / Data protection": "privacy",
+    "Human oversight": "human_oversight",
+    "Risk management": "risk_management",
+    "Sustainability": "sustainability",
+    "Inclusiveness / Equity": "inclusiveness_equity",
+}
+CORE_THEMES = list(THEME_COLUMN_MAP.values())
 CORE_THEME_LABELS = {
     "fairness": "Fairness /\nBias",
     "robustness": "Robustness /\nReliability",
@@ -73,6 +84,10 @@ CORE_THEME_LABELS = {
     "accountability": "Accountability",
     "privacy": "Privacy",
     "safety": "Safety",
+    "human_oversight": "Human\nOversight",
+    "risk_management": "Risk\nManagement",
+    "sustainability": "Sustainability",
+    "inclusiveness_equity": "Inclusiveness /\nEquity",
 }
 
 SECTOR_COLOURS = {"Company": "#4C72B0", "Government": "#DD8452", "Academia": "#55A868"}
@@ -83,4 +98,8 @@ THEME_COLOURMAPS = {
     "Privacy / Data protection": "Purples",
     "Safety": "Reds",
     "Robustness / Reliability": "YlOrBr",
+    "Human oversight": "BuPu",
+    "Risk management": "YlGn",
+    "Sustainability": "Greens",
+    "Inclusiveness / Equity": "PuRd",
 }

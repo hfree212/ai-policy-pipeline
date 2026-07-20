@@ -1,19 +1,19 @@
-organisation,type,region,fairness,robustness,transparency,accountability,privacy,safety,source
-Google,Company,US,1,0,1,1,1,1,ai.google/principles
-Microsoft,Company,US,1,1,1,1,1,1,microsoft.com/ai/responsible-ai
-Meta,Company,US,1,1,1,1,1,1,Meta Responsible AI policy (as reported in Baker & Xiang 2023)
-Amazon,Company,US,1,1,1,1,1,0,AWS Responsible Use of Machine Learning guide
-IBM,Company,US,1,1,1,1,1,0,ibm.com/topics/ai-ethics
-Samsung,Company,South Korea,1,0,1,0,1,1,Samsung RAI framework (as reported in Baker & Xiang 2023)
-OpenAI,Company,US,1,1,1,1,1,1,openai.com/safety and Model Spec
-Anthropic,Company,US,1,1,1,1,1,1,anthropic.com Responsible Scaling Policy v3 and Transparency Hub
-OECD,IGO/Government,International,1,1,1,1,1,1,oecd.ai/en/ai-principles
-US (NIST),Government,US,1,1,1,1,1,1,nist.gov AI Risk Management Framework
-EU (AI HLEG / AI Act),Government,EU,1,1,1,1,1,1,digital-strategy.ec.europa.eu AI Act
-UK (Office for AI / DSIT),Government,UK,1,1,1,1,1,1,gov.uk National AI Strategy / white paper
-Japan (METI),Government,Japan,1,1,1,1,1,1,METI AI governance guidelines
-China (MOST),Government,China,1,1,1,1,1,1,MOST AI governance principles
-India (INDIAai),Government,India,1,1,1,1,1,1,indiaai.gov.in Responsible AI Principles
-Saudi Arabia (SDAIA),Government,Saudi Arabia,1,1,1,1,1,1,SDAIA responsible AI framework
-Australia (CSIRO),Government,Australia,1,1,1,1,1,1,csiro.au Responsible AI
-Academic frameworks (4-source average),Academia,N/A,1.0,0.5,1.0,1.0,1.0,1.0,"Anagnostou 2022; Ashok 2022; Kaur 2022; Li 2023 (aggregate, see Baker & Xiang 2023 Table 2)"
+organisation,type,region,fairness,robustness,transparency,accountability,privacy,safety,human_oversight,risk_management,sustainability,inclusiveness_equity,source
+Google,Company,US,1,0,1,1,1,1,1,1,1,1,ai.google/principles
+Microsoft,Company,US,1,1,1,1,1,1,1,1,1,1,microsoft.com/ai/responsible-ai
+Meta,Company,US,1,1,1,1,1,1,0,0,0,0,"Meta Responsible AI policy (as reported in Baker & Xiang 2023)"
+Amazon,Company,US,1,1,1,1,1,0,1,1,1,1,AWS Responsible Use of Machine Learning guide
+IBM,Company,US,1,1,1,1,1,0,1,1,1,1,ibm.com/topics/ai-ethics
+Samsung,Company,South Korea,1,0,1,0,1,1,1,1,1,1,"Samsung RAI framework (as reported in Baker & Xiang 2023)"
+OpenAI,Company,US,1,1,1,1,1,1,1,1,1,1,openai.com/safety and Model Spec
+Anthropic,Company,US,1,1,1,1,1,1,1,1,1,1,anthropic.com Responsible Scaling Policy v3 and Transparency Hub
+OECD,IGO/Government,International,1,1,1,1,1,1,1,1,1,1,oecd.ai/en/ai-principles
+US (NIST),Government,US,1,1,1,1,1,1,1,1,1,1,nist.gov AI Risk Management Framework
+EU (AI HLEG / AI Act),Government,EU,1,1,1,1,1,1,1,1,1,1,digital-strategy.ec.europa.eu AI Act
+UK (Office for AI / DSIT),Government,UK,1,1,1,1,1,1,1,1,1,1,gov.uk National AI Strategy / white paper
+Japan (METI),Government,Japan,1,1,1,1,1,1,0,0,0,0,METI AI governance guidelines
+China (MOST),Government,China,1,1,1,1,1,1,0,0,0,0,MOST AI governance principles
+India (INDIAai),Government,India,1,1,1,1,1,1,0,0,0,0,indiaai.gov.in Responsible AI Principles
+Saudi Arabia (SDAIA),Government,Saudi Arabia,1,1,1,1,1,1,0,0,0,0,SDAIA responsible AI framework
+Australia (CSIRO),Government,Australia,1,1,1,1,1,1,0,0,0,0,csiro.au Responsible AI
+Academic frameworks (4-source average),Academia,N/A,1.0,0.5,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,"Anagnostou 2022; Ashok 2022; Kaur 2022; Li 2023 (aggregate, see Baker & Xiang 2023 Table 2)"

@@ -15,6 +15,8 @@ import logging
 import matplotlib.pyplot as plt
 from wordcloud import WordCloud
 
+plt.style.use("seaborn-v0_8-white")
+
 from .config import WORDCLOUDS_DIR, COMPARISON_TABLE_MD, THEME_COLOURMAPS
 from .theme_corpus import THEME_CORPUS
 
@@ -32,15 +34,19 @@ def build_wordcloud(theme: str, org_phrases: dict, out_dir=WORDCLOUDS_DIR):
     out_dir.mkdir(parents=True, exist_ok=True)
     text = " ".join(org_phrases.values())
     wc = WordCloud(
-        width=1000, height=600,
+        width=1200, height=700,
         background_color="white",
         colormap=THEME_COLOURMAPS.get(theme, "viridis"),
         stopwords=set(WordCloud().stopwords) | STOPWORDS_EXTRA,
         collocations=True,
-        max_words=60,
+        max_words=80,
+        prefer_horizontal=0.9,
+        contour_width=1,
+        contour_color="#444444",
     ).generate(text)
 
-    fig, ax = plt.subplots(figsize=(10, 6))
+    fig, ax = plt.subplots(figsize=(12, 7))
+    fig.patch.set_facecolor("white")
     ax.imshow(wc, interpolation="bilinear")
     ax.axis("off")
     ax.set_title(f'"{theme}" — what organisations actually mean by it', fontsize=14, weight="bold", pad=12)
